@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.sbscj.slimehunter",
+        "sha256_cert_fingerprints": ["89:2E:71:0C:0C:6F:AD:1B:B5:CB:40:9A:87:40:47:50:E6:9C:24:39:E6:C8:D8:8C:3D:2D:A2:82:98:9C:3B:1B"]
+      }
+    }]
